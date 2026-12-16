@@ -9,6 +9,10 @@ __pycache__/
 /backend/google-calendar-credentials.json
 /backend/google-calendar-token.json
 
+# Local databases (OAuth connections hold user emails and credentials)
+*.sqlite3
+*.sqlite3-journal
+
 # Node / Next.js
 node_modules/
 .next/
